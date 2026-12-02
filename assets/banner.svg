@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Gevorg Hovhannisyan, AI engineer">
-  <rect width="1200" height="300" fill="#0f1b2d"/>
-  <g fill="none" stroke="#c9a24a" stroke-opacity="0.12" stroke-width="1">
-    <path d="M700 0L1200 300M760 0L1200 264M820 0L1200 228M880 0L1200 192"/>
-    <circle cx="1060" cy="90" r="70"/><circle cx="1060" cy="90" r="120"/>
-  </g>
-  <rect x="70" y="62" width="64" height="5" fill="#c9a24a"/>
-  <text x="70" y="140" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Gevorg Hovhannisyan</text>
-  <text x="70" y="188" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#c9a24a">AI engineer · RAG, LLM agents, automation, AI video</text>
-  <text x="70" y="236" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#aab6c8" letter-spacing="1">Yerevan · EN / RU / HY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Gevorg Hovhannisyan, AI/ML Engineer, Yerevan">
+  <rect width="1200" height="300" fill="#F1EDE4"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#15130F"/>
+  <rect x="64" y="58" width="12" height="12" fill="#C2300F"/>
+  <text x="90" y="69" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" letter-spacing="3" fill="#15130F">AI / ML ENGINEER · YEREVAN · GMT+4</text>
+  <text x="60" y="170" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="88" font-weight="700" letter-spacing="-2" textLength="930" lengthAdjust="spacingAndGlyphs" fill="#15130F">Gevorg Hovhannisyan</text>
+  <line x1="64" y1="206" x2="1136" y2="206" stroke="#15130F" stroke-width="1"/>
+  <text x="64" y="246" font-family="Georgia,'Times New Roman',serif" font-size="24" font-style="italic" fill="#15130F">RAG with citations · bots · automation · ML models</text>
+  <text x="1136" y="246" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" letter-spacing="2" fill="#C2300F">EN · RU · HY</text>
+  <rect x="1040" y="58" width="96" height="96" fill="#15130F"/>
+  <text x="1088" y="125" text-anchor="middle" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="700" fill="#FF6B47">GH</text>
 </svg>
