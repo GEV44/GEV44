@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Gevorg Hovhannisyan, AI/ML engineer in Yerevan. I build AI that shows its sources." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Gevorg Hovhannisyan, AI/ML engineer in Yerevan. I build AI that shows its sources." width="100%">
 </picture>
 
 Hi, I'm Gevorg. I build assistants that answer from your own documents and point to the page they used, bots for Telegram and WhatsApp, automations that run without anyone watching, and ML models trained on your data. I work in English, Russian and Armenian, from Yerevan (GMT+4), and I'm open to remote freelance, contract and full-time work.
